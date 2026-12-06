@@ -10,6 +10,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User"
     ],
@@ -48,6 +56,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Leader"
@@ -88,6 +104,13 @@
     "Max": 2,
     "Health": 6,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Heavy Weapon"
@@ -127,6 +150,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -147,7 +177,7 @@
       "Ranged"
     ],
     "VassalName": "Rebel Trooper [Elite]",
-    "VassalID": "IACP_D card-Reb--Rebel Trooper.png",
+    "VassalID": "IACP12_D card-Reb--Rebel Trooper.png",
     "ImageOffset": 0,
     "ImageName": "Rebel Trooper [Elite].png",
     "Playtest": "No"
@@ -163,6 +193,13 @@
     "Max": 1,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -199,6 +236,15 @@
     "Max": 1,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "wild",
+      "wild",
+      "wild"
+    ],
+    "DefenseDice": [
+      "black",
+      "black"
+    ],
     "Traits": [
       "Vehicle",
       "Leader",
@@ -240,6 +286,14 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Spy",
       "Leader"
@@ -279,6 +333,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Hunter"
@@ -318,6 +379,13 @@
     "Max": 4,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Hunter"
@@ -357,6 +425,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler"
     ],
@@ -395,6 +470,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler"
     ],
@@ -432,6 +514,11 @@
     "Max": 2,
     "Health": 21,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [],
     "Traits": [
       "Creature",
       "Brawler"
@@ -457,7 +544,7 @@
       "Ranged"
     ],
     "VassalName": "Bantha Rider [Elite]",
-    "VassalID": "IACP_D card-Merc--Bantha Rider.png",
+    "VassalID": "IACP12_D card-Merc--Bantha Rider.png",
     "ImageOffset": 0,
     "ImageName": "Bantha Rider [Elite].png",
     "Playtest": "No"
@@ -473,6 +560,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 6,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter"
     ],
@@ -512,6 +607,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Hunter",
       "Brawler"
@@ -551,6 +653,14 @@
     "Max": 1,
     "Health": 13,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Leader",
@@ -589,6 +699,14 @@
     "Max": 2,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Creature"
@@ -627,6 +745,15 @@
     "Max": 1,
     "Health": 14,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black",
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Wookiee",
@@ -669,6 +796,15 @@
     "Max": 2,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black",
+      "black"
+    ],
     "Traits": [
       "Vehicle",
       "Heavy Weapon"
@@ -709,6 +845,15 @@
     "Max": 1,
     "Health": 16,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black",
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Leader",
@@ -748,6 +893,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Brawler"
@@ -786,6 +938,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon",
@@ -826,6 +986,14 @@
     "Max": 4,
     "Health": 5,
     "Speed": 2,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon",
@@ -865,6 +1033,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Leader"
@@ -903,6 +1079,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Wookiee",
       "Guardian",
@@ -942,6 +1125,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -980,6 +1170,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -1017,6 +1214,13 @@
     "Max": 1,
     "Health": 6,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler"
     ],
@@ -1054,6 +1258,13 @@
     "Max": 1,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Technician"
@@ -1075,7 +1286,7 @@
       "Ranged"
     ],
     "VassalName": "Mak Eshka'rey",
-    "VassalID": "IACP_D card-Reb--Mak Eshkarey.png",
+    "VassalID": "D card-Reb--Mak Eshka'rey.jpg",
     "ImageOffset": 0,
     "ImageName": "Mak Eshka'rey.png",
     "Playtest": "No"
@@ -1091,6 +1302,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 6,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -1132,6 +1350,13 @@
     "Max": 4,
     "Health": 6,
     "Speed": 6,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -1173,6 +1398,14 @@
     "Max": 4,
     "Health": 5,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -1211,6 +1444,13 @@
     "Max": 4,
     "Health": 8,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Brawler"
@@ -1249,6 +1489,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -1285,6 +1532,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -1320,6 +1574,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Brawler"
@@ -1358,6 +1619,13 @@
     "Max": 4,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Brawler"
@@ -1395,6 +1663,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter"
     ],
@@ -1415,7 +1690,7 @@
       "Ranged"
     ],
     "VassalName": "Dengar",
-    "VassalID": "IACP_D card-Merc--Dengar.png",
+    "VassalID": "D card-Merc--Dengar.jpg",
     "ImageOffset": 5,
     "ImageName": "Dengar.png",
     "Playtest": "No"
@@ -1431,6 +1706,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -1468,6 +1750,13 @@
     "Max": 4,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -1504,6 +1793,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Technician"
@@ -1542,6 +1838,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Hunter",
       "Smuggler"
@@ -1581,6 +1884,13 @@
     "Max": 2,
     "Health": 4,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler"
     ],
@@ -1619,6 +1929,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler"
     ],
@@ -1656,6 +1973,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "wild",
+      "wild"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Hunter"
@@ -1696,6 +2020,13 @@
     "Max": 2,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy"
     ],
@@ -1733,6 +2064,13 @@
     "Max": 4,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy"
     ],
@@ -1769,6 +2107,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Guardian"
@@ -1806,6 +2151,13 @@
     "Max": 4,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Guardian"
@@ -1844,6 +2196,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Vehicle"
@@ -1882,6 +2241,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Vehicle"
@@ -1920,6 +2286,12 @@
     "Max": 1,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "DefenseDice": [],
     "Traits": [
       "Guardian",
       "Hunter"
@@ -1958,6 +2330,14 @@
     "Max": 2,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -1998,6 +2378,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Hunter"
@@ -2037,6 +2425,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Hunter",
       "Smuggler"
@@ -2075,6 +2470,13 @@
     "Max": 2,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Smuggler"
@@ -2114,6 +2516,13 @@
     "Max": 4,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Smuggler"
@@ -2151,6 +2560,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Leader"
@@ -2188,6 +2605,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Smuggler"
@@ -2226,6 +2650,14 @@
     "Max": 1,
     "Health": 8,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader",
       "Spy"
@@ -2249,7 +2681,7 @@
       "Ranged"
     ],
     "VassalName": "Leia Organa",
-    "VassalID": "IACP_D card-Reb--Leia Organa.png",
+    "VassalID": "IACP12_D card-Reb--Leia Organa.png",
     "ImageOffset": 0,
     "ImageName": "Leia Organa.png",
     "Playtest": "No"
@@ -2265,6 +2697,14 @@
     "Max": 1,
     "Health": 16,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Leader",
@@ -2305,6 +2745,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User"
     ],
@@ -2342,6 +2790,10 @@
     "Max": 1,
     "Health": 4,
     "Speed": 3,
+    "AttackDice": [],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -2379,6 +2831,12 @@
     "Max": 1,
     "Health": 6,
     "Speed": 3,
+    "AttackDice": [
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Droid",
       "Technician"
@@ -2421,6 +2879,13 @@
     "Max": 4,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Heavy Weapon"
@@ -2459,6 +2924,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -2494,6 +2966,14 @@
     "Max": 2,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Hunter"
@@ -2534,6 +3014,14 @@
     "Max": 4,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Hunter"
@@ -2572,6 +3060,13 @@
     "Max": 1,
     "Health": 4,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy"
     ],
@@ -2609,6 +3104,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -2646,6 +3148,14 @@
     "Max": 2,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Vehicle"
     ],
@@ -2685,6 +3195,13 @@
     "Max": 2,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -2722,6 +3239,13 @@
     "Max": 4,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -2758,6 +3282,13 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Spy",
       "Brawler"
@@ -2797,6 +3328,13 @@
     "Max": 2,
     "Health": 12,
     "Speed": 3,
+    "AttackDice": [
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -2837,6 +3375,13 @@
     "Max": 4,
     "Health": 9,
     "Speed": 3,
+    "AttackDice": [
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -2877,6 +3422,15 @@
     "Max": 1,
     "Health": 13,
     "Speed": 6,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black",
+      "white"
+    ],
     "Traits": [
       "Guardian",
       "Brawler"
@@ -2899,7 +3453,7 @@
       "Melee"
     ],
     "VassalName": "Royal Guard Champion",
-    "VassalID": "IACP_D card-Imp--Royal Guard Champion.png",
+    "VassalID": "IACP_D card-Imp--Royal Guard Champion.jpg",
     "ImageOffset": 0,
     "ImageName": "Royal Guard Champion.png",
     "Playtest": "No"
@@ -2915,6 +3469,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Force User"
@@ -2953,6 +3514,13 @@
     "Max": 1,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Spy"
@@ -2990,6 +3558,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Smuggler",
       "Technician"
@@ -3028,6 +3603,13 @@
     "Max": 4,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Smuggler",
       "Technician"
@@ -3065,6 +3647,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Trooper"
@@ -3086,7 +3675,7 @@
       "Ranged"
     ],
     "VassalName": "Wing Guard [Elite]",
-    "VassalID": "IACP_D card-Reb--Wing Guard.png",
+    "VassalID": "D card-Merc--Wing Guard elite.jpg",
     "ImageOffset": 0,
     "ImageName": "Wing Guard [Elite].png",
     "Playtest": "No"
@@ -3102,6 +3691,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Trooper"
@@ -3138,6 +3734,14 @@
     "Max": 1,
     "Health": 15,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Hunter"
@@ -3177,6 +3781,14 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Brawler"
@@ -3214,6 +3826,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon"
@@ -3251,6 +3870,13 @@
     "Max": 4,
     "Health": 6,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon"
@@ -3288,6 +3914,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Spy"
@@ -3327,6 +3960,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler"
     ],
@@ -3365,6 +4005,13 @@
     "Max": 4,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler"
     ],
@@ -3402,6 +4049,13 @@
     "Max": 2,
     "Health": 13,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Wookiee"
@@ -3440,6 +4094,13 @@
     "Max": 4,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Wookiee"
@@ -3610,7 +4271,7 @@
     "Variant": "FFG",
     "Characteristics": [],
     "VassalName": "Explosive Armaments",
-    "VassalID": "IACP_D card-Merc--Explosive Armaments.png",
+    "VassalID": "D card-Merc--Explosive Armaments.jpg",
     "ImageOffset": 0,
     "ImageName": "Explosive Armaments.png",
     "Playtest": "No"
@@ -4033,7 +4694,7 @@
     "Variant": "FFG",
     "Characteristics": [],
     "VassalName": "Cross-Training [Elite]",
-    "VassalID": "IACP_D card-Imp--Cross Training.png",
+    "VassalID": "D card-Imp--Cross-Training.jpg",
     "ImageOffset": 0,
     "ImageName": "Cross-Training [Elite].png",
     "Playtest": "No"
@@ -4258,6 +4919,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 2,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Smuggler",
@@ -4353,6 +5021,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -4421,6 +5097,13 @@
     "Max": 2,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Brawler"
@@ -4487,6 +5170,8 @@
     "Max": 1,
     "Health": 6,
     "Speed": 3,
+    "AttackDice": [],
+    "DefenseDice": [],
     "Traits": [
       "Brawler"
     ],
@@ -4549,6 +5234,14 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Smuggler"
@@ -4618,6 +5311,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Heavy Weapon",
@@ -4657,6 +5358,13 @@
     "Max": 1,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Technician"
@@ -4696,6 +5404,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -4733,6 +5448,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Technician"
@@ -4802,6 +5524,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Leader",
@@ -4843,6 +5572,14 @@
     "Max": 1,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Trooper"
@@ -4912,6 +5649,13 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Brawler"
@@ -4950,6 +5694,13 @@
     "Max": 1,
     "Health": 13,
     "Speed": 3,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Leader"
@@ -4988,6 +5739,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Leader",
@@ -5058,6 +5817,14 @@
     "Max": 2,
     "Health": 16,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Vehicle",
       "Heavy Weapon"
@@ -5100,6 +5867,13 @@
     "Max": 4,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Trooper",
@@ -5140,6 +5914,13 @@
     "Max": 4,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Spy"
@@ -5147,7 +5928,6 @@
     "TraitsRequired": [],
     "Color": "gray",
     "UnitsRequired": [],
-    "Text": [],
     "Abilities": [],
     "SpecialAbilities": [
       "Shape. When you are deployed, you may gain 1 Form card of your choice from the supply.",
@@ -5159,7 +5939,7 @@
       "Ranged"
     ],
     "VassalName": "Clawdite Shapeshifter [Regular]",
-    "VassalID": "IACP_D card-Merc--Clawdite Shapeshifter regular.png",
+    "VassalID": "D card-Merc--Clawdite Shapeshifter regular.png",
     "ImageOffset": 0,
     "ImageName": "Clawdite Shapeshifter [Regular].png",
     "Playtest": "No"
@@ -5175,6 +5955,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Wookiee",
       "Heavy Weapon"
@@ -5212,6 +6000,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 5,
+    "AttackDice": [
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Leader",
@@ -5317,6 +6112,13 @@
     "Max": 4,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Brawler",
@@ -5355,6 +6157,14 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Spy"
@@ -5362,7 +6172,6 @@
     "TraitsRequired": [],
     "Color": "red",
     "UnitsRequired": [],
-    "Text": [],
     "Abilities": [],
     "SpecialAbilities": [
       "Shape. When you are deployed, you may gain 1 Form card of your choice from the supply.",
@@ -5374,7 +6183,7 @@
       "Ranged"
     ],
     "VassalName": "Clawdite Shapeshifter [Elite]",
-    "VassalID": "IACP_D card-Merc--Clawdite Shapeshifter elite.png",
+    "VassalID": "D card-Merc--Clawdite Shapeshifter elite.jpg",
     "ImageOffset": 0,
     "ImageName": "Clawdite Shapeshifter [Elite].png",
     "Playtest": "No"
@@ -5390,6 +6199,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Brawler",
@@ -5430,6 +6246,14 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Trooper",
@@ -5470,6 +6294,10 @@
     "Max": 1,
     "Health": 4,
     "Speed": 3,
+    "AttackDice": [
+      "blue"
+    ],
+    "DefenseDice": [],
     "Traits": [
       "Droid"
     ],
@@ -5504,6 +6332,13 @@
     "Max": 1,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Guardian"
@@ -5544,6 +6379,14 @@
     "Max": 1,
     "Health": 9,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Brawler"
     ],
@@ -5566,7 +6409,7 @@
       "Melee"
     ],
     "VassalName": "Tress Hacnua",
-    "VassalID": "IACP_D card-Reb--Tress Hacnua.png",
+    "VassalID": "006 Tress Hacnua Final.png",
     "ImageOffset": 0,
     "ImageName": "Tress Hacnua.png",
     "Playtest": "No"
@@ -5582,6 +6425,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Creature"
     ],
@@ -5619,6 +6469,13 @@
     "Max": 4,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Creature"
     ],
@@ -5656,6 +6513,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Guardian"
@@ -5678,7 +6543,7 @@
       "Ranged"
     ],
     "VassalName": "CT-1701",
-    "VassalID": "IACP_D card-Reb--CT-1701.png",
+    "VassalID": "IACP12_D card-Reb--CT-1701.png",
     "ImageOffset": 0,
     "ImageName": "CT-1701.png",
     "Playtest": "No"
@@ -5694,6 +6559,13 @@
     "Max": 4,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Guardian"
@@ -5732,6 +6604,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Guardian"
@@ -5770,6 +6649,14 @@
     "Max": 1,
     "Health": 14,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Leader"
@@ -5807,6 +6694,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Smuggler"
@@ -5876,6 +6771,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Hunter",
       "Vehicle"
@@ -5943,6 +6846,14 @@
     "Max": 1,
     "Health": 9,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Leader"
@@ -6036,6 +6947,14 @@
     "Max": 1,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -6103,6 +7022,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Leader",
@@ -6143,6 +7070,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Heavy Weapon",
@@ -6182,6 +7117,13 @@
     "Max": 1,
     "Health": 12,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Brawler"
@@ -6221,6 +7163,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -6258,6 +7207,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Brawler"
@@ -6295,6 +7251,14 @@
     "Max": 1,
     "Health": 14,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Leader"
@@ -6334,6 +7298,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Leader"
@@ -6371,6 +7343,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Trooper"
@@ -6410,6 +7390,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader",
       "Spy",
@@ -6453,6 +7441,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User"
     ],
@@ -6493,6 +7489,13 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Brawler"
@@ -6531,6 +7534,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -6570,6 +7581,14 @@
     "Max": 2,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -6611,6 +7630,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -6649,6 +7675,14 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Droid",
@@ -6689,6 +7723,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Hunter"
@@ -6723,6 +7765,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -6759,6 +7808,14 @@
     "Max": 1,
     "Health": 15,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Hunter"
@@ -6797,6 +7854,13 @@
     "Max": 2,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Trooper"
@@ -6834,6 +7898,13 @@
     "Max": 2,
     "Health": 13,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Wookiee"
@@ -6914,6 +7985,15 @@
     "Max": 2,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black",
+      "black"
+    ],
     "Traits": [
       "Vehicle",
       "Heavy Weapon"
@@ -6956,6 +8036,14 @@
     "Max": 1,
     "Health": 14,
     "Speed": 6,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Vehicle"
@@ -6997,6 +8085,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Leader"
@@ -7035,6 +8131,14 @@
     "Max": 1,
     "Health": 13,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Wookiee",
       "Guardian",
@@ -7075,6 +8179,15 @@
     "Max": 1,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "wild",
+      "wild",
+      "wild"
+    ],
+    "DefenseDice": [
+      "black",
+      "black"
+    ],
     "Traits": [
       "Vehicle",
       "Leader",
@@ -7150,6 +8263,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler"
     ],
@@ -7188,6 +8308,15 @@
     "Max": 1,
     "Health": 13,
     "Speed": 6,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black",
+      "white"
+    ],
     "Traits": [
       "Guardian",
       "Brawler"
@@ -7259,6 +8388,14 @@
     "Max": 1,
     "Health": 9,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -7298,6 +8435,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Brawler"
@@ -7336,6 +8481,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter"
     ],
@@ -7373,6 +8526,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Technician"
@@ -7413,6 +8573,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Guardian"
@@ -7454,6 +8622,13 @@
     "Max": 2,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Brawler"
@@ -7493,6 +8668,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Spy",
@@ -7534,6 +8716,14 @@
     "Max": 2,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Vehicle"
     ],
@@ -7573,6 +8763,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Spy",
       "Trooper"
@@ -7613,6 +8810,10 @@
     "Max": 1,
     "Health": 9,
     "Speed": 3,
+    "AttackDice": [],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User"
     ],
@@ -7633,7 +8834,7 @@
       "Non-Combatant"
     ],
     "VassalName": "Yoda",
-    "VassalID": "IACP_D card-Reb--Yoda.png",
+    "VassalID": "IACP_D card-Reb--Yoda.jpg",
     "ImageOffset": 28,
     "ImageName": "Yoda [IACP].png",
     "Playtest": "No"
@@ -7649,6 +8850,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler"
     ],
@@ -7686,6 +8894,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy"
     ],
@@ -7724,6 +8939,14 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Spy",
       "Leader"
@@ -7763,6 +8986,14 @@
     "Max": 2,
     "Health": 13,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Vehicle"
@@ -7772,14 +9003,14 @@
     "UnitsRequired": [],
     "Text": [],
     "Abilities": [
-      "+1[BLOCK]",
+      "+1[BLOCK], +2 Acc.",
       "Massive",
       "[SURGE]: +2[DAMAGE]",
       "[SURGE]: Pierce 2"
     ],
     "SpecialAbilities": [
-      "Vanguard: While attacking, if the target is within 3 spaces of you, you may replace 1 die in your attack pool with 1 red die.",
-      "Run And Gun: While attacking during your activation, you may reroll up to 1 attack die unless you are occupying a space you were occupying at the start of your activation."
+      "Mortar Launcher: At the end of the round, you may move up to 2 spaces. Then, choose a space within 3 spaces that contains a hostile figure and roll 1 red die. Each figure on or adjacent to that space suffers [DAMAGE] equal to the [DAMAGE] results.",
+      "Vanguard: While attacking a figure within 3 spaces, you may replace one die in your attack pool with 1 red die."
     ],
     "Variant": "IACP",
     "Characteristics": [
@@ -7788,8 +9019,8 @@
       "Ranged"
     ],
     "VassalName": "AT-RT [Elite]",
-    "VassalID": "IACP13_D card-Reb--AT-RT.png",
-    "ImageOffset": 30,
+    "VassalID": "IACP_D card-Reb--AT-RT.jpg",
+    "ImageOffset": 20,
     "ImageName": "AT-RT [Elite] [IACP].png",
     "Playtest": "No"
   },
@@ -7804,6 +9035,13 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Brawler"
@@ -7843,6 +9081,13 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader",
       "Brawler"
@@ -7883,6 +9128,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -7921,6 +9173,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Guardian"
@@ -7960,6 +9220,14 @@
     "Max": 1,
     "Health": 12,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Guardian"
@@ -7999,6 +9267,10 @@
     "Max": 1,
     "Health": 2,
     "Speed": 3,
+    "AttackDice": [],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User"
     ],
@@ -8065,6 +9337,14 @@
     "Max": 2,
     "Health": 8,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon",
@@ -8106,6 +9386,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Technician"
@@ -8144,6 +9431,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Smuggler"
@@ -8183,6 +9477,13 @@
     "Max": 1,
     "Health": 8,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Hunter"
@@ -8221,6 +9522,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -8258,6 +9566,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon"
@@ -8284,7 +9600,7 @@
       "Ranged"
     ],
     "VassalName": "Mortar Trooper [Elite]",
-    "VassalID": "IACP_D card-Imp--Mortar Trooper.png",
+    "VassalID": "IACP12_D card-Imp--Mortar Trooper.png",
     "ImageOffset": 0,
     "ImageName": "Mortar Trooper [Elite] [IACP].png",
     "Playtest": "No"
@@ -8332,6 +9648,13 @@
     "Max": 2,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -8370,6 +9693,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Heavy Weapon"
@@ -8442,6 +9772,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Hunter",
       "Brawler"
@@ -8481,6 +9818,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Spy",
       "Brawler"
@@ -8521,6 +9866,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Spy",
       "Leader",
@@ -8562,6 +9915,14 @@
     "Max": 1,
     "Health": 13,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Leader",
@@ -8602,6 +9963,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader",
       "Spy"
@@ -8642,6 +10011,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Force User"
@@ -8680,6 +10056,14 @@
     "Max": 1,
     "Health": 7,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Technician"
@@ -8701,7 +10085,7 @@
       "Ranged"
     ],
     "VassalName": "Doctor Aphra",
-    "VassalID": "IACP_D card-Merc--Doctor Aphra.png",
+    "VassalID": "IACP_D card-Merc--Doctor Aphra tech.png",
     "ImageOffset": 20,
     "ImageName": "Doctor Aphra [IACP].png",
     "Playtest": "No"
@@ -8717,6 +10101,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon"
@@ -8755,6 +10146,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Hunter"
@@ -8793,6 +10192,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Leader",
@@ -8832,6 +10239,14 @@
     "Max": 1,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Brawler",
@@ -8874,6 +10289,14 @@
     "Max": 1,
     "Health": 16,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Leader",
@@ -8915,6 +10338,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Brawler"
@@ -8953,6 +10384,13 @@
     "Max": 1,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader",
       "Spy"
@@ -8993,6 +10431,13 @@
     "Max": 2,
     "Health": 12,
     "Speed": 3,
+    "AttackDice": [
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -9121,6 +10566,14 @@
     "Max": 1,
     "Health": 14,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Brawler",
@@ -9162,6 +10615,13 @@
     "Max": 1,
     "Health": 5,
     "Speed": 3,
+    "AttackDice": [
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Smuggler",
       "Leader"
@@ -9201,6 +10661,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Guardian"
@@ -9240,6 +10708,13 @@
     "Max": 2,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Trooper"
@@ -9278,6 +10753,14 @@
     "Max": 2,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Creature"
@@ -9344,6 +10827,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon"
@@ -9380,6 +10870,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler",
       "Trooper"
@@ -9419,6 +10917,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -9440,7 +10946,7 @@
       "Melee"
     ],
     "VassalName": "Moff Gideon",
-    "VassalID": "IACP_D card-Imp--Moff Gideon.png",
+    "VassalID": "010 Moff Gideon Final.png",
     "ImageOffset": 15,
     "ImageName": "Moff Gideon [IACP].png",
     "Playtest": "No"
@@ -9456,6 +10962,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper"
     ],
@@ -9495,6 +11009,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Heavy Weapon"
@@ -9529,6 +11050,13 @@
     "Max": 1,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Hunter",
       "Leader"
@@ -9568,6 +11096,13 @@
     "Max": 2,
     "Health": 4,
     "Speed": 5,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Smuggler"
     ],
@@ -9605,6 +11140,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Hunter"
@@ -9646,6 +11189,14 @@
     "Max": 2,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Hunter",
@@ -9670,7 +11221,7 @@
     ],
     "VassalName": "Purge Commander [Elite]",
     "VassalID": "IACP11_D card-Imp--Purge Commander.png",
-    "ImageOffset": 10,
+    "ImageOffset": 20,
     "ImageName": "Purge Commander [Elite] [IACP].png",
     "Playtest": "No"
   },
@@ -9685,6 +11236,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Hunter",
@@ -9720,6 +11278,13 @@
     "Max": 1,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -9758,6 +11323,13 @@
     "Max": 1,
     "Health": 15,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler",
       "Guardian"
@@ -9799,6 +11371,13 @@
     "Max": 1,
     "Health": 11,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "red"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Leader"
@@ -9926,6 +11505,12 @@
     "Max": 1,
     "Health": 4,
     "Speed": 3,
+    "AttackDice": [
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Droid"
     ],
@@ -10064,6 +11649,10 @@
     "Max": 1,
     "Health": 1,
     "Speed": 4,
+    "AttackDice": [
+      "green"
+    ],
+    "DefenseDice": [],
     "Traits": [
       "Droid"
     ],
@@ -10303,6 +11892,14 @@
     "Max": 1,
     "Health": 11,
     "Speed": 3,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Heavy Weapon"
@@ -10344,6 +11941,14 @@
     "Max": 1,
     "Health": 14,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Force User",
       "Technician"
@@ -10383,6 +11988,14 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Brawler",
       "Guardian"
@@ -10424,6 +12037,14 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Technician",
       "Trooper",
@@ -10463,6 +12084,14 @@
     "Max": 1,
     "Health": 9,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Vehicle",
       "Leader",
@@ -10505,6 +12134,11 @@
     "Max": 1,
     "Health": 8,
     "Speed": 2,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [],
     "Traits": [
       "Creature",
       "Guardian",
@@ -10545,6 +12179,13 @@
     "Max": 2,
     "Health": 8,
     "Speed": 6,
+    "AttackDice": [
+      "green",
+      "red"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Creature",
       "Brawler"
@@ -10616,6 +12257,13 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Hunter",
@@ -10656,6 +12304,13 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Vehicle",
@@ -10770,6 +12425,10 @@
     "Max": 1,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Technician"
@@ -10820,7 +12479,7 @@
     "Variant": "IACP",
     "Characteristics": [],
     "VassalName": "Scavenged Walker",
-    "VassalID": "IACP_D card-Merc--Scavenged Walker.png",
+    "VassalID": "IACP9_D card-Merc--Scavenged Walker.png",
     "ImageOffset": 25,
     "ImageName": "Scavenged Walker [IACP].png",
     "Playtest": "No"
@@ -10836,6 +12495,13 @@
     "Max": 2,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Brawler"
     ],
@@ -10859,7 +12525,7 @@
       "Ranged"
     ],
     "VassalName": "Ewok Warrior [Elite]",
-    "VassalID": "IACP_D card-Reb--Ewok Warrior.png",
+    "VassalID": "IACP9_D card-Reb--Ewok Warrior (Elite).png",
     "ImageOffset": 10,
     "ImageName": "Ewok Warrior [Elite] [IACP].png",
     "Playtest": "No"
@@ -10888,7 +12554,7 @@
     "Variant": "IACP",
     "Characteristics": [],
     "VassalName": "A New Hope",
-    "VassalID": "IACP_D card-Reb--A New Hope.png",
+    "VassalID": "IACP9_D card-Reb--A_New_Hope.png",
     "ImageOffset": 0,
     "ImageName": "A New Hope [IACP].png",
     "Playtest": "No"
@@ -10904,6 +12570,13 @@
     "Max": 1,
     "Health": 3,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Technician"
     ],
@@ -10928,7 +12601,7 @@
       "Ranged"
     ],
     "VassalName": "Bodhi Rook",
-    "VassalID": "IACP_D card-Reb--Bodhi Rook.png",
+    "VassalID": "IACP10_D card-Reb--Bodhi Rook.png",
     "ImageOffset": 15,
     "ImageName": "Bodhi Rook [IACP].png",
     "Playtest": "No"
@@ -10944,6 +12617,14 @@
     "Max": 1,
     "Health": 8,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "blue"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Hunter"
     ],
@@ -10965,7 +12646,7 @@
       "Ranged"
     ],
     "VassalName": "Fennec Shand",
-    "VassalID": "IACP_D card-Merc--Fennec Shand.png",
+    "VassalID": "IACP_D card-Merc--Fennec_Shand.png",
     "ImageOffset": 25,
     "ImageName": "Fennec Shand [IACP].png",
     "Playtest": "No"
@@ -10981,6 +12662,14 @@
     "Max": 1,
     "Health": 14,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Force User",
       "Hunter",
@@ -11005,7 +12694,7 @@
       "Melee"
     ],
     "VassalName": "Fifth Brother",
-    "VassalID": "IACP_D card-Imp--Fifth Brother.png",
+    "VassalID": "IACP9_D card-Imp--Fifth Brother Agent Inquisitorious.png",
     "ImageOffset": 15,
     "ImageName": "Fifth Brother [IACP].png",
     "Playtest": "No"
@@ -11021,6 +12710,13 @@
     "Max": 2,
     "Health": 6,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader"
     ],
@@ -11058,6 +12754,14 @@
     "Max": 1,
     "Health": 13,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Wookiee",
       "Brawler",
@@ -11081,7 +12785,7 @@
       "Ranged"
     ],
     "VassalName": "Krrsantan",
-    "VassalID": "IACP_D card-Merc--Krrsantan.png",
+    "VassalID": "IACP9_D card-Merc--Krrsantan.png",
     "ImageOffset": 25,
     "ImageName": "Krrsantan [IACP].png",
     "Playtest": "No"
@@ -11097,6 +12801,13 @@
     "Max": 2,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Trooper",
       "Creature"
@@ -11122,7 +12833,7 @@
       "Ranged"
     ],
     "VassalName": "Tauntaun Rider [Elite]",
-    "VassalID": "IACP_D card-Reb--Tauntaun Rider.png",
+    "VassalID": "005 Tauntaun Rider Final.png",
     "ImageOffset": 20,
     "ImageName": "Tauntaun Rider [Elite] [IACP].png",
     "Playtest": "No"
@@ -11138,6 +12849,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Brawler"
     ],
@@ -11190,7 +12909,7 @@
     "Variant": "IACP",
     "Characteristics": [],
     "VassalName": "Nemiks Manifesto",
-    "VassalID": "IACP_D card-Reb--Nemik's Manifesto.png",
+    "VassalID": "007 Nemik's Manifesto Final.png",
     "ImageOffset": 0,
     "ImageName": "Nemiks Manifesto [IACP].png",
     "Playtest": "No"
@@ -11220,7 +12939,7 @@
     "Variant": "IACP",
     "Characteristics": [],
     "VassalName": "Rogue One",
-    "VassalID": "IACP_D card-Reb--Rogue One.png",
+    "VassalID": "008 Rogue One Final.png",
     "ImageOffset": 0,
     "ImageName": "Rogue One [IACP].png",
     "Playtest": "No"
@@ -11236,6 +12955,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Trooper",
       "Vehicle"
@@ -11260,7 +12987,7 @@
       "Ranged"
     ],
     "VassalName": "74-Z Speeder Bike [Elite]",
-    "VassalID": "IACP_D card-Imp--74-Z Speeder Bike.png",
+    "VassalID": "IACP12_D card-Imp--74-Z Speeder Bike.png",
     "ImageOffset": 20,
     "ImageName": "74-Z Speeder Bike [Elite] [IACP].png",
     "Playtest": "No"
@@ -11309,6 +13036,14 @@
     "Max": 1,
     "Health": 13,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Vehicle",
       "Heavy Weapon",
@@ -11317,7 +13052,6 @@
     "TraitsRequired": [],
     "Color": "red",
     "UnitsRequired": [],
-    "Text": [],
     "Abilities": [
       "[SURGE]: Gain 1[BLOCK TOKEN]",
       "[SURGE]: Gain 1[BLOCK TOKEN]",
@@ -11335,7 +13069,7 @@
       "Ranged"
     ],
     "VassalName": "Paz Vizsla",
-    "VassalID": "IACP_D card-Merc--Paz Vizsla.png",
+    "VassalID": "014 Paz Vizsla Final.png",
     "ImageOffset": 25,
     "ImageName": "Paz Vizsla [IACP].png",
     "Playtest": "No"
@@ -11398,7 +13132,7 @@
     "Variant": "IACP",
     "Characteristics": [],
     "VassalName": "Imperial Citadel",
-    "VassalID": "IACP_D card-Imp--Imperial Citadel.png",
+    "VassalID": "IACP11_D card-Imp--Imperial Citadel.png",
     "ImageOffset": -35,
     "ImageName": "Imperial Citadel [IACP].png",
     "Playtest": "No"
@@ -11414,12 +13148,19 @@
     "Max": 1,
     "Health": 4,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Spy",
       "Technician"
     ],
     "TraitsRequired": [],
-    "Color": "Red",
+    "Color": "gray",
     "UnitsRequired": [],
     "Text": [],
     "Abilities": [
@@ -11453,6 +13194,13 @@
     "Max": 1,
     "Health": 5,
     "Speed": 4,
+    "AttackDice": [
+      "blue",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader",
       "Technician"
@@ -11476,7 +13224,7 @@
       "Ranged"
     ],
     "VassalName": "Dr. Royce Hemlock",
-    "VassalID": "IACP_D card-Imp--Dr Royce Hemlock.png",
+    "VassalID": "IACP11_D card-Imp--Dr Royce Hemlock.png",
     "ImageOffset": 10,
     "ImageName": "Dr. Royce Hemlock [IACP].png",
     "Playtest": "No"
@@ -11492,6 +13240,13 @@
     "Max": 1,
     "Health": 12,
     "Speed": 5,
+    "AttackDice": [
+      "red",
+      "green"
+    ],
+    "DefenseDice": [
+      "white"
+    ],
     "Traits": [
       "Leader",
       "Vehicle"
@@ -11519,10 +13274,10 @@
       "Mobile"
     ],
     "VassalName": "Bo-Katan Kryze",
-    "VassalID": "IACP_D card-Merc--Bo-Katan Kryze.png",
+    "VassalID": "IACP12_D card-Merc--Bo-Katan Kryze.png",
     "ImageName": "Bo-Katan Kryze [IACP].png",
     "ImageOffset": 25,
-    "Playtest": "Yes"
+    "Playtest": "No"
   },
   {
     "ID": 329,
@@ -11535,6 +13290,11 @@
     "Max": 2,
     "Health": 21,
     "Speed": 5,
+    "AttackDice": [
+      "blue",
+      "red"
+    ],
+    "DefenseDice": [],
     "Traits": [
       "Creature",
       "Brawler"
@@ -11575,6 +13335,14 @@
     "Max": 1,
     "Health": 10,
     "Speed": 4,
+    "AttackDice": [
+      "green",
+      "green",
+      "green"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Guardian",
       "Leader"
@@ -11591,7 +13359,7 @@
     "SpecialAbilities": [
       "Beskar Armor: After deployment, you gain 2 [BLOCK TOKEN]",
       "This is the Way: When a friendly figure within 4 space resolves and attack, if the defender was defeated, that figure gains 1 [BLOCK TOKEN]",
-      "Survival is Strength: While a friendly figure within 4 spaces is defending, if it spent a [BLOCK TOKEN], you may choose one attack die. Your opponent must reroll that die."
+      "Survival is Strength: While a friendly figure within 4 spaces is defending, if it spent a [BLOCK TOKEN], it may reroll one attack die."
     ],
     "Variant": "IACP",
     "Characteristics": [
@@ -11599,7 +13367,7 @@
       "Small"
     ],
     "VassalName": "The Armorer",
-    "VassalID": "IACP_D card-Merc--The Armorer.png",
+    "VassalID": "IACP12_D card-Merc--The Armorer.png",
     "ImageName": "The Armorer [IACP].png",
     "ImageOffset": 25,
     "Playtest": "No"
@@ -11615,6 +13383,14 @@
     "Max": 2,
     "Health": 7,
     "Speed": 4,
+    "AttackDice": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "DefenseDice": [
+      "black"
+    ],
     "Traits": [
       "Droid",
       "Brawler"
@@ -11637,119 +13413,10 @@
       "Melee"
     ],
     "VassalName": "KX-Series Security Droid [Elite]",
-    "VassalID": "IACP_D card-Imp--KX-Series Security Droid.png",
+    "VassalID": "IACP12_D card-Imp--KX-Series Security Droid.png",
     "ImageName": "KX-Series Security Droid [Elite] [IACP].png",
     "ImageOffset": 0,
-    "Playtest": "Yes"
-  },
-  {
-    "ID": 332,
-    "CardGroup": "Deployment",
-    "Name": "Clawdite Shapeshifter",
-    "CardClass": "Elite",
-    "Faction": "Mercenary",
-    "Cost": 6,
-    "FigureCount": 1,
-    "Max": 2,
-    "Health": 8,
-    "Speed": 4,
-    "Traits": [
-      "Hunter",
-      "Spy"
-    ],
-    "TraitsRequired": [],
-    "Color": "Red",
-    "UnitsRequired": [],
-    "Text": [],
-    "Abilities": [],
-    "SpecialAbilities": [
-      "Shape. When you are deployed, you may gain 1 Form card of your choice from the supply.",
-      "Shift: At the start of each round, you may switch your Form card with 1 other Form card of your choice."
-    ],
-    "Variant": "IACP",
-    "Characteristics": [
-      "Small",
-      "Ranged"
-    ],
-    "VassalName": "Clawdite Shapeshifter [Elite]",
-    "Playtest": "No",
-    "ImageOffset": 0,
-    "ImageName": "Clawdite Shapeshifter [Elite] [IACP].png"
-  },
-  {
-    "ID": 333,
-    "CardGroup": "Deployment",
-    "Name": "Clawdite Shapeshifter",
-    "CardClass": "Regular",
-    "Faction": "Mercenary",
-    "Cost": 4,
-    "FigureCount": 1,
-    "Max": 4,
-    "Health": 6,
-    "Speed": 4,
-    "Traits": [
-      "Hunter",
-      "Spy"
-    ],
-    "TraitsRequired": [],
-    "Color": "Gray",
-    "UnitsRequired": [],
-    "Text": [],
-    "Abilities": [],
-    "SpecialAbilities": [
-      "Shape. When you are deployed, you may gain 1 Form card of your choice from the supply.",
-      "Shift: At the start of each round, you may switch your Form card with 1 other Form card of your choice."
-    ],
-    "Variant": "IACP",
-    "Characteristics": [
-      "Small",
-      "Ranged"
-    ],
-    "VassalName": "Clawdite Shapeshifter [Regular]",
-    "Playtest": "No",
-    "ImageOffset": 0,
-    "ImageName": "Clawdite Shapeshifter [Regular] [IACP].png"
-  },
-  {
-    "ID": 334,
-    "CardGroup": "Deployment",
-    "Name": "AT-RT ",
-    "CardClass": "Elite",
-    "Faction": "Rebel",
-    "Cost": 8,
-    "FigureCount": 1,
-    "Max": 2,
-    "Health": 13,
-    "Speed": 5,
-    "Traits": [
-      "Trooper",
-      "Vehicle"
-    ],
-    "TraitsRequired": [],
-    "Color": "Red",
-    "UnitsRequired": [],
-    "Text": [],
-    "Abilities": [
-      "+1[BLOCK], +2 Acc.",
-      "Massive",
-      "[SURGE]: +2[DAMAGE]",
-      "[SURGE]: Pierce 2"
-    ],
-    "SpecialAbilities": [
-      "Mortar Launcher: At the end of the round, you may move up to 2 spaces. Then, choose a space within 3 spaces that contains a hostile figure and roll 1 red die. Each figure on or adjacent to that space suffers [DAMAGE] equal to the [DAMAGE] results.",
-      "Vanguard: While attacking a figure within 3 spaces, you may replace one die in your attack pool with 1 red die."
-    ],
-    "Variant": "IACP",
-    "Characteristics": [
-      "Large",
-      "Massive",
-      "Ranged"
-    ],
-    "VassalName": "AT-RT  [Elite]",
-    "Playtest": "Yes",
-    "ImageOffset": 20,
-    "ImageName": "AT-RT  [Elite] [IACP].png",
-    "VassalID": "IACP13_D card-Reb--AT-RT.png"
+    "Playtest": "No"
   },
   {
     "ID": 1001,
@@ -12301,7 +13968,7 @@
     "Variant": "FFG",
     "Characteristics": null,
     "VassalName": "Wookiee Rage",
-    "VassalID": "IACP_C card--Wookiee Rage.png",
+    "VassalID": "IACP12_C card--Wookiee Rage.png",
     "ImageOffset": 0,
     "ImageName": "Wookiee Rage.png",
     "Playtest": "No"
@@ -12383,7 +14050,7 @@
     "Variant": "FFG",
     "Characteristics": null,
     "VassalName": "Close the Gap",
-    "VassalID": "IACP_C card--Close the Gap.png",
+    "VassalID": "C card--Close the Gap.jpg",
     "ImageOffset": 0,
     "ImageName": "Close the Gap.png",
     "Playtest": "No"
@@ -12740,7 +14407,7 @@
     "Variant": "FFG",
     "Characteristics": null,
     "VassalName": "Lord of the Sith",
-    "VassalID": "IACP_C card--Lord of the Sith.png",
+    "VassalID": "C card--Lord of the Sith.jpg",
     "ImageOffset": 0,
     "ImageName": "Lord of the Sith.png",
     "Playtest": "No"
@@ -16102,7 +17769,7 @@
     "Variant": "FFG",
     "Characteristics": null,
     "VassalName": "Stimulants",
-    "VassalID": "IACP_C card--Stimulants.png",
+    "VassalID": "IACP12_C card--Stimulants.png",
     "ImageOffset": 0,
     "ImageName": "Stimulants.png",
     "Playtest": "No"
@@ -16756,7 +18423,7 @@
     "Variant": "FFG",
     "Characteristics": null,
     "VassalName": "Take Position",
-    "VassalID": "IACP_C card--Take Position.png",
+    "VassalID": "C card--Take Position.jpg",
     "ImageOffset": 0,
     "ImageName": "Take Position.png",
     "Playtest": "No"
@@ -18249,7 +19916,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Get Behind Me",
-    "VassalID": "IACP_C card--Get Behind Me.png",
+    "VassalID": "IACP_C card--Get behind me.jpg",
     "ImageOffset": 0,
     "ImageName": "Get Behind Me [IACP].png",
     "Playtest": "No"
@@ -19924,7 +21591,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Disarm",
-    "VassalID": "IACP_C card--Disarm.png",
+    "VassalID": "IACP9_C card--Disarm.png",
     "ImageOffset": 0,
     "ImageName": "Disarm [IACP].png",
     "Playtest": "No"
@@ -19952,7 +21619,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Retaliation",
-    "VassalID": "IACP_C card--Retaliation.png",
+    "VassalID": "IACP9_C card--Retaliation.png",
     "ImageOffset": 0,
     "ImageName": "Retaliation [IACP].png",
     "Playtest": "No"
@@ -19980,7 +21647,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Transmit the Plans",
-    "VassalID": "IACP_C card--Transmit the Plans.png",
+    "VassalID": "IACP9_C card--Transmit the Plans.png",
     "ImageOffset": 0,
     "ImageName": "Transmit the Plans [IACP].png",
     "Playtest": "No"
@@ -20012,10 +21679,10 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "You Will Not Deny Me",
-    "VassalID": "IACP_C card--You Will Not Deny Me.png",
+    "VassalID": "IACP11_C card--You Will Not Deny Me.png",
     "ImageOffset": 0,
     "ImageName": "You Will Not Deny Me [IACP].png",
-    "Playtest": "Yes"
+    "Playtest": "No"
   },
   {
     "ID": 1310,
@@ -20095,7 +21762,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Capitalize",
-    "VassalID": "IACP_C card--Capitalize.png",
+    "VassalID": "001 Capitalize Final.png",
     "ImageOffset": 0,
     "ImageName": "Capitalize [IACP].png",
     "Playtest": "No"
@@ -20152,7 +21819,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Smoke Grenade",
-    "VassalID": "IACP_C card--Smoke Grenade.png",
+    "VassalID": "Smoke Grenade Final.png",
     "ImageOffset": 0,
     "ImageName": "Smoke Grenade [IACP].png",
     "Playtest": "No"
@@ -20211,7 +21878,7 @@
       "Melee"
     ],
     "VassalName": "Overheated",
-    "VassalID": "IACP_C card--Overheated.png",
+    "VassalID": "015 Overheated Final.png",
     "ImageOffset": 0,
     "ImageName": "Overheated [IACP].png",
     "Playtest": "No"
@@ -20241,7 +21908,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Cloned Reinforcements",
-    "VassalID": "IACP_C card--Cloned Reinforcements.png",
+    "VassalID": "IACP11_C card--Cloned Reinforcements.png",
     "ImageOffset": 0,
     "ImageName": "Cloned Reinforcements [IACP].png",
     "Playtest": "No"
@@ -20271,7 +21938,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Disengage",
-    "VassalID": "IACP_C card--Disengage.png",
+    "VassalID": "IACP11_C card--Disengage.png",
     "ImageOffset": 0,
     "ImageName": "Disengage [IACP].png",
     "Playtest": "No"
@@ -20331,7 +21998,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Paid in Beskar",
-    "VassalID": "IACP_C card--Paid in Beskar.png",
+    "VassalID": "IACP11_C card--Paid in Beskar.png",
     "ImageOffset": 0,
     "ImageName": "Paid in Beskar [IACP].png",
     "Playtest": "No"
@@ -20364,7 +22031,7 @@
     "Variant": "IACP",
     "Characteristics": null,
     "VassalName": "Self-Augmentation",
-    "VassalID": "IACP_C card--Self-Augmentation.png",
+    "VassalID": "IACP11_C card--Self-Augmentation.png",
     "ImageOffset": -10,
     "ImageName": "Self-Augmentation [IACP].png",
     "Playtest": "No"
@@ -20422,7 +22089,7 @@
     "SpecialAbilities": [],
     "Variant": "IACP",
     "VassalName": "Mandalorian Steel",
-    "VassalID": "IACP_C card--Mandalorian Steel.png",
+    "VassalID": "IACP12_C card--Mandalorian Steel.png",
     "ImageName": "Mandalorian Steel [IACP].png",
     "ImageOffset": 0,
     "Playtest": "No"
@@ -20451,10 +22118,10 @@
     "SpecialAbilities": [],
     "Variant": "IACP",
     "VassalName": "Gauntlet Blade",
-    "VassalID": "IACP_C card--Gauntlet Blade.png",
+    "VassalID": "IACP12_C card--Gauntlet Blade.png",
     "ImageName": "Gauntlet Blade [IACP].png",
     "ImageOffset": 0,
-    "Playtest": "Yes"
+    "Playtest": "No"
   },
   {
     "ID": 1328,
@@ -20481,7 +22148,7 @@
     "SpecialAbilities": [],
     "Variant": "IACP",
     "VassalName": "Dioxis Fumes",
-    "VassalID": "IACP_C card--Dioxis Fumes.png",
+    "VassalID": "IACP12_C card--Dioxis Fumes.png",
     "ImageName": "Dioxis Fumes [IACP].png",
     "ImageOffset": 5,
     "Playtest": "No"
